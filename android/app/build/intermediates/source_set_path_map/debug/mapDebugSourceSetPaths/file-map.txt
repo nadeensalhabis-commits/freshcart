@@ -1,0 +1,46 @@
+com.freshcart.app-drawerlayout-1.1.1-0 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\004a91d40ef674e8a9041881d0892bf9\transformed\drawerlayout-1.1.1\res
+com.freshcart.app-constraintlayout-2.0.1-1 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\09713f26a1a089821e93cef5382fe17d\transformed\constraintlayout-2.0.1\res
+com.freshcart.app-navigation-runtime-2.7.7-2 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\17b782c7964352b8ef8af7428c8b256c\transformed\navigation-runtime-2.7.7\res
+com.freshcart.app-emoji2-1.3.0-3 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\1887968b9453b65aa905f72b1f88a7f7\transformed\emoji2-1.3.0\res
+com.freshcart.app-appcompat-1.7.0-4 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\1ad5d81293179a39a17ccecf7df9a6ef\transformed\appcompat-1.7.0\res
+com.freshcart.app-lifecycle-livedata-2.6.2-5 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\274a48a898e1f7a0b6b14a1021807346\transformed\lifecycle-livedata-2.6.2\res
+com.freshcart.app-savedstate-ktx-1.2.1-6 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\284ab150b9ac4dd8b531afd96c87770e\transformed\savedstate-ktx-1.2.1\res
+com.freshcart.app-appcompat-resources-1.7.0-7 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\35017cbd5c2688b1657bcf25683797bf\transformed\appcompat-resources-1.7.0\res
+com.freshcart.app-navigation-fragment-2.7.7-8 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\35f78b03ecd96bdc2555d1e8c84805b5\transformed\navigation-fragment-2.7.7\res
+com.freshcart.app-lifecycle-livedata-core-2.6.2-9 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\3ba994a04d275e1d5e4cca25eff7ee7a\transformed\lifecycle-livedata-core-2.6.2\res
+com.freshcart.app-emoji2-views-helper-1.3.0-10 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\3c9c888bea81d7fd83cac07cd34b27f5\transformed\emoji2-views-helper-1.3.0\res
+com.freshcart.app-savedstate-1.2.1-11 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\405dbe70f0964dd67bca6739406123f5\transformed\savedstate-1.2.1\res
+com.freshcart.app-transition-1.5.0-12 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\43c5a4fd70bc6a275090b15148c5779f\transformed\transition-1.5.0\res
+com.freshcart.app-startup-runtime-1.1.1-13 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\49c1c050b356e29dcf341dbf30a76580\transformed\startup-runtime-1.1.1\res
+com.freshcart.app-material-1.12.0-14 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\4e41cfd688f0c663f7cc7298d2b06c3e\transformed\material-1.12.0\res
+com.freshcart.app-recyclerview-1.1.0-15 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\4f7377295bbe96dcb66ea90750e5c2ab\transformed\recyclerview-1.1.0\res
+com.freshcart.app-window-1.0.0-16 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\62372f0dfd40a34bf99125a4ebcc50c8\transformed\window-1.0.0\res
+com.freshcart.app-lifecycle-viewmodel-ktx-2.6.2-17 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\7753d9e1ad7439632b7bb54d426d4f10\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.freshcart.app-lifecycle-viewmodel-2.6.2-18 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\78b0f2748f1f50d2a51da4a60afe7561\transformed\lifecycle-viewmodel-2.6.2\res
+com.freshcart.app-profileinstaller-1.3.1-19 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\7c763804dde89eb727ed288f84600f33\transformed\profileinstaller-1.3.1\res
+com.freshcart.app-navigation-ui-2.7.7-20 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\7f5f79e82cd44f79e23b17a02ac5c91c\transformed\navigation-ui-2.7.7\res
+com.freshcart.app-core-1.13.0-21 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\906753b1313d0d6416aa8391cc212691\transformed\core-1.13.0\res
+com.freshcart.app-lifecycle-runtime-2.6.2-22 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\91c03094d821fa6efa5f7286946c0c9f\transformed\lifecycle-runtime-2.6.2\res
+com.freshcart.app-fragment-1.6.2-23 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\9ce2ef0235e225c38fb31cb7a1452e3b\transformed\fragment-1.6.2\res
+com.freshcart.app-core-ktx-1.13.0-24 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\a30d541b3e6d144da1e23735b272a2e4\transformed\core-ktx-1.13.0\res
+com.freshcart.app-core-runtime-2.2.0-25 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\a5c8e2c4a40dffd47c483d4b682cfd27\transformed\core-runtime-2.2.0\res
+com.freshcart.app-lifecycle-process-2.6.2-26 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\ac41fc5dde15c4a4b3f6a5e608d90d03\transformed\lifecycle-process-2.6.2\res
+com.freshcart.app-annotation-experimental-1.4.0-27 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\bc6b5a887c45e0d6553f5cf94c3fe4e4\transformed\annotation-experimental-1.4.0\res
+com.freshcart.app-coordinatorlayout-1.1.0-28 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\bc8a089edee3c523a789e6d71136d04a\transformed\coordinatorlayout-1.1.0\res
+com.freshcart.app-slidingpanelayout-1.2.0-29 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\be66c7637301d248938c2d361c7a384a\transformed\slidingpanelayout-1.2.0\res
+com.freshcart.app-activity-1.8.0-30 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\c0c0d00eb8b7f7b9e75c3d4a4f87bec9\transformed\activity-1.8.0\res
+com.freshcart.app-navigation-common-2.7.7-31 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\c0f06b2ee6bca236ec51fe4b9da8a031\transformed\navigation-common-2.7.7\res
+com.freshcart.app-activity-ktx-1.8.0-32 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\cfa217a6280ed3e6cc1ed21110695f13\transformed\activity-ktx-1.8.0\res
+com.freshcart.app-cardview-1.0.0-33 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\d45ae0677267ac768e93e67f5707fcb7\transformed\cardview-1.0.0\res
+com.freshcart.app-lifecycle-viewmodel-savedstate-2.6.2-34 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\d98023eba9c2446861175a3f747a1d08\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.freshcart.app-lifecycle-livedata-core-ktx-2.6.2-35 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\f98918c878c23ce987ccf7cb0a9b021f\transformed\lifecycle-livedata-core-ktx-2.6.2\res
+com.freshcart.app-lifecycle-runtime-ktx-2.6.2-36 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\f9b77a4c8a700555a640cdc6ece8af03\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.freshcart.app-fragment-ktx-1.6.2-37 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\fc1098a8b069c0b28ac79d3c36fa0933\transformed\fragment-ktx-1.6.2\res
+com.freshcart.app-viewpager2-1.0.0-38 C:\Users\Zainab Salhab\.gradle\caches\transforms-4\fffc695550f4b229fbb35aa438dd2df4\transformed\viewpager2-1.0.0\res
+com.freshcart.app-pngs-39 D:\Computer Science\L3\S5\I3350 - Mobile Application (5 credits)\2026-2027-Dr.AhmadIssaAlaeddine-I3350\Project\proj\android\app\build\generated\res\pngs\debug
+com.freshcart.app-resValues-40 D:\Computer Science\L3\S5\I3350 - Mobile Application (5 credits)\2026-2027-Dr.AhmadIssaAlaeddine-I3350\Project\proj\android\app\build\generated\res\resValues\debug
+com.freshcart.app-packageDebugResources-41 D:\Computer Science\L3\S5\I3350 - Mobile Application (5 credits)\2026-2027-Dr.AhmadIssaAlaeddine-I3350\Project\proj\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.freshcart.app-packageDebugResources-42 D:\Computer Science\L3\S5\I3350 - Mobile Application (5 credits)\2026-2027-Dr.AhmadIssaAlaeddine-I3350\Project\proj\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.freshcart.app-debug-43 D:\Computer Science\L3\S5\I3350 - Mobile Application (5 credits)\2026-2027-Dr.AhmadIssaAlaeddine-I3350\Project\proj\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.freshcart.app-debug-44 D:\Computer Science\L3\S5\I3350 - Mobile Application (5 credits)\2026-2027-Dr.AhmadIssaAlaeddine-I3350\Project\proj\android\app\src\debug\res
+com.freshcart.app-main-45 D:\Computer Science\L3\S5\I3350 - Mobile Application (5 credits)\2026-2027-Dr.AhmadIssaAlaeddine-I3350\Project\proj\android\app\src\main\res

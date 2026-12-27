@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+id home
+id login
+id logout
+id nav
+id nav_host
+id password
+id register
+id title
+id toHome
+id toLogin
+id username
+layout activity_main
+layout fragment_home
+layout fragment_login
+navigation nav
+xml network

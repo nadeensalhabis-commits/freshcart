@@ -1,0 +1,10 @@
+#Sun Dec 27 23:38:52 EET 2026
+base.0=D\:\\Computer Science\\L3\\S5\\I3350 - Mobile Application (5 credits)\\2026-2027-Dr.AhmadIssaAlaeddine-I3350\\Project\\proj\\android\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=D\:\\Computer Science\\L3\\S5\\I3350 - Mobile Application (5 credits)\\2026-2027-Dr.AhmadIssaAlaeddine-I3350\\Project\\proj\\android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.2=D\:\\Computer Science\\L3\\S5\\I3350 - Mobile Application (5 credits)\\2026-2027-Dr.AhmadIssaAlaeddine-I3350\\Project\\proj\\android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=5/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex
